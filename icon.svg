@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="20" fill="#0b1018"/>
+  <polygon points="52,128 76,128 70,70 58,70" fill="#2a303a"/>
+  <rect x="62" y="78" width="4" height="12" fill="#d9b43a"/>
+  <rect x="62" y="100" width="4" height="14" fill="#d9b43a"/>
+  <circle cx="92" cy="30" r="10" fill="#cfd8ff"/>
+  <rect x="24" y="40" width="40" height="30" fill="#1b2330"/>
+  <polygon points="20,40 44,22 68,40" fill="#141b26"/>
+  <rect x="32" y="50" width="8" height="8" fill="#e8b34a"/>
+  <text x="64" y="118" font-size="14" font-family="sans-serif" font-weight="bold" fill="#e8b34a" text-anchor="middle">LAST STOP</text>
+</svg>
